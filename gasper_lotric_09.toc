@@ -1,0 +1,10 @@
+\babel@toc {slovene}{}
+\contentsline {section}{\numberline {1}Uvod}{2}%
+\contentsline {subsection}{\numberline {1.1}Nlaoga}{4}%
+\contentsline {subsubsection}{\numberline {1.1.1}Dodatna naloga}{4}%
+\contentsline {subsection}{\numberline {1.2}Kubični $B$-zlepki}{5}%
+\contentsline {section}{\numberline {2}Fourierova metoda}{5}%
+\contentsline {subsection}{\numberline {2.1}Periodični robni pogoji}{5}%
+\contentsline {subsection}{\numberline {2.2}Dirichletovi robni pogoji}{6}%
+\contentsline {section}{\numberline {3}Kolokacijska metoda}{8}%
+\contentsline {section}{\numberline {4}Časovna zahtevnost}{8}%
